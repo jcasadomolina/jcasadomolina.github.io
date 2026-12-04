@@ -3,8 +3,8 @@ import { onMounted, onUnmounted, ref } from 'vue'
 import { ArrowDown, ArrowUpRight, BadgeCheck, BriefcaseBusiness, Code2, FileText, GraduationCap } from '@lucide/vue'
 import portfolio from '../data.json'
 
-const degrees = portfolio.training.filter((item) => !item.certificate)
-const certificates = portfolio.training.filter((item) => item.certificate)
+const degrees = portfolio.training.filter((item) => item.icon !== 'badge-check')
+const certificates = portfolio.training.filter((item) => item.icon === 'badge-check')
 
 const roles = ['Desarrollador Full-Stack', 'Ingeniero de Software', 'Creador de producto']
 const activeRole = ref(0)
@@ -145,7 +145,7 @@ onUnmounted(() => {
             <p class="project-kind">{{ item.subtitle }}</p>
             <h3>{{ item.title }}</h3>
             <p>{{ item.description }}</p>
-            <a class="project-link" :href="item.certificate" target="_blank" rel="noreferrer">
+            <a v-if="item.certificate" class="project-link" :href="item.certificate" target="_blank" rel="noreferrer">
               Ver certificado <ArrowUpRight :size="15" aria-hidden="true" />
             </a>
           </article>

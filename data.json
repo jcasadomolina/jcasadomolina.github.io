@@ -10,13 +10,17 @@
         "email": "jacasadomolina@gmail.com",
         "cv": "/data/Curriculum Vitae Jose Antonio Casado Molina.pdf",
         "github": "https://github.com/jcasadomolina",
-        "likedin": "https://www.linkedin.com/in/jose-antonio-casado-molina-976007385"
+        "likedin": "https://www.linkedin.com/in/jose-antonio-casado-molina/"
     },
     "about": "Graduado en Ingeniería del Software por la Universidad de Málaga con un perfil técnico versátil en desarrollo de sistemas web y móviles. Experiencia práctica en Frontend con Angular e iOS con Swift (UIKit y SwiftUI), complementada con base Full-Stack en Python, trabajo con metodologías ágiles (Scrum) y flujo GitFlow.",
     "technologies": [
         {
             "icon": "devicon-swift-plain",
             "name": "Swift"
+        },
+        {
+            "icon": "devicon-xcode-plain",
+            "name": "Xcode"
         },
         {
             "icon": "devicon-kotlin-plain",
@@ -69,6 +73,14 @@
         {
             "icon": "devicon-java-plain",
             "name": "Java"
+        },
+        {
+            "icon": "devicon-spring-original",
+            "name": "Spring Boot"
+        },
+        {
+            "icon": "devicon-hibernate-plain",
+            "name": "Hibernate"
         },
         {
             "icon": "devicon-cplusplus-plain",
@@ -274,6 +286,30 @@
             "subtitle": "Bachillerato Tecnológico",
             "description": "Base técnica preuniversitaria orientada a tecnología e ingeniería.",
             "date": "2019 - 2021",
+            "certificate": ""
+        },
+        {
+            "icon": "badge-check",
+            "title": "Desarrollo web. Frameworks",
+            "subtitle": "Certificación",
+            "description": "Certificación en desarrollo web con frameworks de frontend y backend.",
+            "date": "Formación complementaria",
+            "certificate": ""
+        },
+        {
+            "icon": "badge-check",
+            "title": "Nivel 3: Frameworks - Frontend",
+            "subtitle": "Certificación",
+            "description": "Certificación de nivel 3 en frameworks de frontend.",
+            "date": "Formación complementaria",
+            "certificate": ""
+        },
+        {
+            "icon": "badge-check",
+            "title": "Nivel 3: Desarrollo de Aplicaciones Móviles",
+            "subtitle": "Certificación",
+            "description": "Certificación de nivel 3 en desarrollo de aplicaciones móviles.",
+            "date": "Formación complementaria",
             "certificate": ""
         },
         {
