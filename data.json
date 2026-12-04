@@ -290,11 +290,19 @@
         },
         {
             "icon": "badge-check",
-            "title": "Desarrollo web. Frameworks",
-            "subtitle": "Certificación",
-            "description": "Certificación en desarrollo web con frameworks de frontend y backend.",
-            "date": "Formación complementaria",
-            "certificate": ""
+            "title": "Integrated Skills in English (ISE II) · Inglés B2",
+            "subtitle": "Trinity College London",
+            "description": "Certificado oficial de inglés de nivel B2 (MCER) en las cuatro destrezas: comprensión y expresión oral y escrita.",
+            "date": "2026",
+            "certificate": "https://certificates.trinitycollege.com/88a45201-67df-4a00-89af-b036ed5620d2"
+        },
+        {
+            "icon": "badge-check",
+            "title": "Itinerario: Desarrollo web. Frameworks",
+            "subtitle": "Fundae",
+            "description": "Itinerario de 150 horas de desarrollo web con frameworks de frontend y backend. Diploma de aprovechamiento.",
+            "date": "2026",
+            "certificate": "https://www.efundae.es/mod/customcert/verify_certificate.php?code=LaEjYlO67E"
         },
         {
             "icon": "badge-check",
@@ -306,11 +314,11 @@
         },
         {
             "icon": "badge-check",
-            "title": "Nivel 3: Desarrollo de Aplicaciones Móviles",
-            "subtitle": "Certificación",
-            "description": "Certificación de nivel 3 en desarrollo de aplicaciones móviles.",
-            "date": "Formación complementaria",
-            "certificate": ""
+            "title": "Nivel 4: Desarrollo de Aplicaciones Móviles",
+            "subtitle": "Fundae",
+            "description": "Curso de 39 horas de desarrollo de aplicaciones móviles. Diploma de aprovechamiento.",
+            "date": "2026",
+            "certificate": "https://www.efundae.es/mod/customcert/verify_certificate.php?code=e9rv3XCPsU"
         },
         {
             "icon": "badge-check",
@@ -357,7 +365,7 @@
         {
             "image": "/extra_1.jpg",
             "title": "Idiomas",
-            "description": "Inglés B1 (Trinity) con nivel de competencia real B2 y preparación para certificación oficial.",
+            "description": "Inglés B2 certificado por Trinity College London (ISE II).",
             "url": ""
         },
         {
