@@ -10,13 +10,29 @@
         "email": "jacasadomolina@gmail.com",
         "cv": "/data/Curriculum Vitae Jose Antonio Casado Molina.pdf",
         "github": "https://github.com/jcasadomolina",
-        "likedin": "https://www.linkedin.com/in/jose-antonio-casado-molina-976007385"
+        "likedin": "https://www.linkedin.com/in/jose-antonio-casado-molina/"
     },
     "about": "Graduado en Ingeniería del Software por la Universidad de Málaga con un perfil técnico versátil en desarrollo de sistemas web y móviles. Experiencia práctica en Frontend con Angular e iOS con Swift (UIKit y SwiftUI), complementada con base Full-Stack en Python, trabajo con metodologías ágiles (Scrum) y flujo GitFlow.",
     "technologies": [
         {
             "icon": "devicon-swift-plain",
             "name": "Swift"
+        },
+        {
+            "icon": "devicon-xcode-plain",
+            "name": "Xcode"
+        },
+        {
+            "icon": "devicon-kotlin-plain",
+            "name": "Kotlin"
+        },
+        {
+            "icon": "devicon-android-plain",
+            "name": "Android"
+        },
+        {
+            "icon": "devicon-jetpackcompose-plain",
+            "name": "Jetpack Compose"
         },
         {
             "icon": "devicon-typescript-plain",
@@ -27,8 +43,28 @@
             "name": "JavaScript"
         },
         {
+            "icon": "devicon-react-original",
+            "name": "React"
+        },
+        {
+            "icon": "devicon-nextjs-plain",
+            "name": "Next.js"
+        },
+        {
+            "icon": "devicon-vuejs-plain",
+            "name": "Vue"
+        },
+        {
             "icon": "devicon-angularjs-plain",
             "name": "Angular"
+        },
+        {
+            "icon": "devicon-nodejs-plain",
+            "name": "Node.js"
+        },
+        {
+            "icon": "devicon-express-original",
+            "name": "Express"
         },
         {
             "icon": "devicon-python-plain",
@@ -37,6 +73,14 @@
         {
             "icon": "devicon-java-plain",
             "name": "Java"
+        },
+        {
+            "icon": "devicon-spring-original",
+            "name": "Spring Boot"
+        },
+        {
+            "icon": "devicon-hibernate-plain",
+            "name": "Hibernate"
         },
         {
             "icon": "devicon-cplusplus-plain",
@@ -51,12 +95,20 @@
             "name": "SQL Server"
         },
         {
+            "icon": "devicon-postgresql-plain",
+            "name": "PostgreSQL"
+        },
+        {
             "icon": "devicon-git-plain",
             "name": "Git"
         },
         {
             "icon": "devicon-github-original",
             "name": "GitHub"
+        },
+        {
+            "icon": "devicon-gradle-plain",
+            "name": "Gradle"
         }
     ],
     "experience": [
@@ -69,6 +121,58 @@
         }
     ],
     "projects": [
+        {
+            "icon": "key-round",
+            "title": "AirPass: gestor de contraseñas compatible con KeePass",
+            "subtitle": "App para Windows y Android",
+            "description": "Gestor de contraseñas para Windows y Android que usa el formato abierto KDBX 4 de KeePass. Cifrado AES-256/ChaCha20 con Argon2id, sincronización con fusión de cambios vía Google Drive, OneDrive, Dropbox o Nextcloud/WebDAV, y sincronización directa por QR en la red local con canal cifrado AES-GCM. Desbloqueo con huella en Android y bloqueo automático.",
+            "technologies": [
+                {
+                    "icon": "devicon-kotlin-plain",
+                    "name": "Kotlin"
+                },
+                {
+                    "icon": "devicon-jetpackcompose-plain",
+                    "name": "Compose Multiplatform"
+                },
+                {
+                    "icon": "devicon-android-plain",
+                    "name": "Android"
+                },
+                {
+                    "icon": "devicon-gradle-plain",
+                    "name": "Gradle"
+                }
+            ],
+            "image": "",
+            "url": "https://github.com/jcasadomolina/AirPass",
+            "github": "https://github.com/jcasadomolina/AirPass",
+            "demo": ""
+        },
+        {
+            "icon": "music",
+            "title": "PlayFerry: listas de Spotify a YouTube Music",
+            "subtitle": "Herramienta de terminal",
+            "description": "Asistente de terminal que pasa listas de reproducción de Spotify a YouTube Music. Importa la lista exportada, busca cada canción y decide si es la misma comparando título, artista y duración; las dudosas se las pregunta al usuario. Inicio de sesión con código de dispositivo de Google, sin contraseñas, y exportación de listas a CSV.",
+            "technologies": [
+                {
+                    "icon": "devicon-python-plain",
+                    "name": "Python"
+                },
+                {
+                    "icon": "terminal",
+                    "name": "Rich"
+                },
+                {
+                    "icon": "list-music",
+                    "name": "ytmusicapi"
+                }
+            ],
+            "image": "",
+            "url": "https://github.com/jcasadomolina/playferry",
+            "github": "https://github.com/jcasadomolina/playferry",
+            "demo": ""
+        },
         {
             "icon": "share-2",
             "title": "Nodex: notas y enlaces organizados con IA",
@@ -186,6 +290,38 @@
         },
         {
             "icon": "badge-check",
+            "title": "Integrated Skills in English (ISE II) · Inglés B2",
+            "subtitle": "Trinity College London",
+            "description": "Certificado oficial de inglés de nivel B2 (MCER) en las cuatro destrezas: comprensión y expresión oral y escrita.",
+            "date": "2026",
+            "certificate": "https://certificates.trinitycollege.com/88a45201-67df-4a00-89af-b036ed5620d2"
+        },
+        {
+            "icon": "badge-check",
+            "title": "Itinerario: Desarrollo web. Frameworks",
+            "subtitle": "Fundae",
+            "description": "Itinerario de 150 horas de desarrollo web con frameworks de frontend y backend. Diploma de aprovechamiento.",
+            "date": "2026",
+            "certificate": "https://www.efundae.es/mod/customcert/verify_certificate.php?code=LaEjYlO67E"
+        },
+        {
+            "icon": "badge-check",
+            "title": "Nivel 3: Frameworks - Frontend",
+            "subtitle": "Certificación",
+            "description": "Certificación de nivel 3 en frameworks de frontend.",
+            "date": "Formación complementaria",
+            "certificate": ""
+        },
+        {
+            "icon": "badge-check",
+            "title": "Nivel 4: Desarrollo de Aplicaciones Móviles",
+            "subtitle": "Fundae",
+            "description": "Curso de 39 horas de desarrollo de aplicaciones móviles. Diploma de aprovechamiento.",
+            "date": "2026",
+            "certificate": "https://www.efundae.es/mod/customcert/verify_certificate.php?code=e9rv3XCPsU"
+        },
+        {
+            "icon": "badge-check",
             "title": "Angular 21 - Desde cero hasta profesional",
             "subtitle": "Udemy",
             "description": "Curso de 14.5 horas de especialización en Angular.",
@@ -229,7 +365,7 @@
         {
             "image": "/extra_1.jpg",
             "title": "Idiomas",
-            "description": "Inglés B1 (Trinity) con nivel de competencia real B2 y preparación para certificación oficial.",
+            "description": "Inglés B2 certificado por Trinity College London (ISE II).",
             "url": ""
         },
         {
