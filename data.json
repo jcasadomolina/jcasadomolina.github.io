@@ -19,6 +19,18 @@
             "name": "Swift"
         },
         {
+            "icon": "devicon-kotlin-plain",
+            "name": "Kotlin"
+        },
+        {
+            "icon": "devicon-android-plain",
+            "name": "Android"
+        },
+        {
+            "icon": "devicon-jetpackcompose-plain",
+            "name": "Jetpack Compose"
+        },
+        {
             "icon": "devicon-typescript-plain",
             "name": "TypeScript"
         },
@@ -27,8 +39,28 @@
             "name": "JavaScript"
         },
         {
+            "icon": "devicon-react-original",
+            "name": "React"
+        },
+        {
+            "icon": "devicon-nextjs-plain",
+            "name": "Next.js"
+        },
+        {
+            "icon": "devicon-vuejs-plain",
+            "name": "Vue"
+        },
+        {
             "icon": "devicon-angularjs-plain",
             "name": "Angular"
+        },
+        {
+            "icon": "devicon-nodejs-plain",
+            "name": "Node.js"
+        },
+        {
+            "icon": "devicon-express-original",
+            "name": "Express"
         },
         {
             "icon": "devicon-python-plain",
@@ -51,12 +83,20 @@
             "name": "SQL Server"
         },
         {
+            "icon": "devicon-postgresql-plain",
+            "name": "PostgreSQL"
+        },
+        {
             "icon": "devicon-git-plain",
             "name": "Git"
         },
         {
             "icon": "devicon-github-original",
             "name": "GitHub"
+        },
+        {
+            "icon": "devicon-gradle-plain",
+            "name": "Gradle"
         }
     ],
     "experience": [
@@ -69,6 +109,58 @@
         }
     ],
     "projects": [
+        {
+            "icon": "key-round",
+            "title": "AirPass: gestor de contraseñas compatible con KeePass",
+            "subtitle": "App para Windows y Android",
+            "description": "Gestor de contraseñas para Windows y Android que usa el formato abierto KDBX 4 de KeePass. Cifrado AES-256/ChaCha20 con Argon2id, sincronización con fusión de cambios vía Google Drive, OneDrive, Dropbox o Nextcloud/WebDAV, y sincronización directa por QR en la red local con canal cifrado AES-GCM. Desbloqueo con huella en Android y bloqueo automático.",
+            "technologies": [
+                {
+                    "icon": "devicon-kotlin-plain",
+                    "name": "Kotlin"
+                },
+                {
+                    "icon": "devicon-jetpackcompose-plain",
+                    "name": "Compose Multiplatform"
+                },
+                {
+                    "icon": "devicon-android-plain",
+                    "name": "Android"
+                },
+                {
+                    "icon": "devicon-gradle-plain",
+                    "name": "Gradle"
+                }
+            ],
+            "image": "",
+            "url": "https://github.com/jcasadomolina/AirPass",
+            "github": "https://github.com/jcasadomolina/AirPass",
+            "demo": ""
+        },
+        {
+            "icon": "music",
+            "title": "PlayFerry: listas de Spotify a YouTube Music",
+            "subtitle": "Herramienta de terminal",
+            "description": "Asistente de terminal que pasa listas de reproducción de Spotify a YouTube Music. Importa la lista exportada, busca cada canción y decide si es la misma comparando título, artista y duración; las dudosas se las pregunta al usuario. Inicio de sesión con código de dispositivo de Google, sin contraseñas, y exportación de listas a CSV.",
+            "technologies": [
+                {
+                    "icon": "devicon-python-plain",
+                    "name": "Python"
+                },
+                {
+                    "icon": "terminal",
+                    "name": "Rich"
+                },
+                {
+                    "icon": "list-music",
+                    "name": "ytmusicapi"
+                }
+            ],
+            "image": "",
+            "url": "https://github.com/jcasadomolina/playferry",
+            "github": "https://github.com/jcasadomolina/playferry",
+            "demo": ""
+        },
         {
             "icon": "share-2",
             "title": "Nodex: notas y enlaces organizados con IA",

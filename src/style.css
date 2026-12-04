@@ -77,6 +77,15 @@ h1 em, em { font-family: Georgia, serif; font-weight: 400; }
 .project-link-demo { color: var(--accent-soft); }
 .project-link-demo:hover { color: var(--paper); }
 
+.credential-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.credential-card { display: flex; flex-direction: column; padding: 28px; border: 1px solid var(--line); transition: border-color .2s ease; }
+.credential-card:hover { border-color: var(--accent-soft); }
+.credential-icon { margin-bottom: 34px; color: var(--accent-soft); }
+.credential-card h3 { margin: 0 0 10px; color: var(--paper); font-size: 1.1rem; line-height: 1.2; letter-spacing: -.03em; }
+.credential-card > p:not(.project-kind) { margin: 0 0 22px; color: var(--muted); font-size: .86rem; line-height: 1.65; }
+.credential-card > p.credential-issuer { margin-bottom: 8px; color: var(--paper); }
+.credential-card .project-link { margin-top: auto; }
+
 .skills-section { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; padding: 116px 0; border-top: 1px solid var(--line); }
 .skills-list { padding-top: 6px; }
 .skill { padding: 11px 13px; color: var(--paper); font-size: .76rem; }
@@ -105,7 +114,7 @@ h1 em, em { font-family: Georgia, serif; font-weight: 400; }
   .content-section { padding: 82px 0; }
   .section-heading { display: block; margin-bottom: 42px; }
   .section-caption { margin-top: 22px; text-align: left; }
-  .project-grid { grid-template-columns: 1fr; }
+  .project-grid, .credential-grid { grid-template-columns: 1fr; }
   .project-card { min-height: 0; padding: 25px; }
   .skills-section, .contact-section { padding: 84px 0; }
   .footer { flex-direction: column; }

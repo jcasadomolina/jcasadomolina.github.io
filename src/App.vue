@@ -1,7 +1,10 @@
 <script setup>
 import { onMounted, onUnmounted, ref } from 'vue'
-import { ArrowDown, ArrowUpRight, BriefcaseBusiness, Code2, FileText } from '@lucide/vue'
+import { ArrowDown, ArrowUpRight, BadgeCheck, BriefcaseBusiness, Code2, FileText, GraduationCap } from '@lucide/vue'
 import portfolio from '../data.json'
+
+const degrees = portfolio.training.filter((item) => !item.certificate)
+const certificates = portfolio.training.filter((item) => item.certificate)
 
 const roles = ['Desarrollador Full-Stack', 'Ingeniero de Software', 'Creador de producto']
 const activeRole = ref(0)
@@ -45,6 +48,7 @@ onUnmounted(() => {
         <a href="#perfil">Sobre mí</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#habilidades">Habilidades</a>
+        <a href="#certificados">Certificados</a>
       </nav>
       <a class="header-contact" :href="`mailto:${portfolio.media.email}`">Hablemos <ArrowUpRight :size="15" aria-hidden="true" /></a>
     </header>
@@ -117,6 +121,34 @@ onUnmounted(() => {
             <i :class="['tech-icon', technology.icon]" :title="technology.name" aria-hidden="true"></i>
             {{ technology.name }}
           </span>
+        </div>
+      </section>
+
+      <section id="certificados" class="content-section credentials-section" aria-labelledby="credentials-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">04 — Formación</p>
+            <h2 id="credentials-title">Certificados y titulaciones</h2>
+          </div>
+          <p class="section-caption">Lo que he estudiado<br />y lo que sigo aprendiendo.</p>
+        </div>
+        <div class="credential-grid">
+          <article v-for="item in degrees" :key="item.title" class="credential-card">
+            <GraduationCap class="credential-icon" :size="22" :stroke-width="1.6" aria-hidden="true" />
+            <p class="project-kind">{{ item.date }}</p>
+            <h3>{{ item.subtitle }}</h3>
+            <p class="credential-issuer">{{ item.title }}</p>
+            <p>{{ item.description }}</p>
+          </article>
+          <article v-for="item in certificates" :key="item.title" class="credential-card">
+            <BadgeCheck class="credential-icon" :size="22" :stroke-width="1.6" aria-hidden="true" />
+            <p class="project-kind">{{ item.subtitle }}</p>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.description }}</p>
+            <a class="project-link" :href="item.certificate" target="_blank" rel="noreferrer">
+              Ver certificado <ArrowUpRight :size="15" aria-hidden="true" />
+            </a>
+          </article>
         </div>
       </section>
 
