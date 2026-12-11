@@ -1,0 +1,199 @@
+% Portafolio de José Antonio Casado Molina
+% Compilar con XeLaTeX:  xelatex portfolio.tex   (o: latexmk -xelatex portfolio.tex)
+% El contenido sale de data.json; actualiza ambos a la vez.
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[a4paper,margin=1.7cm,top=1.5cm,bottom=1.6cm]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{Lato}{\setmainfont{Lato}}{\setmainfont{Latin Modern Sans}}
+\usepackage[spanish]{babel}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{1F5FAD}
+\definecolor{ink}{HTML}{1E2329}
+\definecolor{muted}{HTML}{5B6573}
+\definecolor{chip}{HTML}{E8EFF8}
+\definecolor{rule}{HTML}{D5DCE5}
+\color{ink}
+
+\hypersetup{
+  pdftitle={José Antonio Casado Molina · Portafolio},
+  pdfauthor={José Antonio Casado Molina},
+  pdfsubject={Portafolio de proyectos y certificados},
+  pdfkeywords={Swift, Angular, Kotlin, Python, desarrollo de software}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{muted}José Antonio Casado Molina · Portafolio}
+\fancyfoot[R]{\footnotesize\color{muted}\thepage\,/\,\pageref{LastPage}}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{\MakeUppercase}[{\vspace{-0.6ex}\color{rule}\rule{\linewidth}{0.8pt}}]
+\titlespacing*{\section}{0pt}{14pt}{7pt}
+
+\newcommand{\link}[2]{\href{#1}{\color{accent}#2}}
+\newcommand{\chip}[1]{\tcbox[on line,colback=chip,colframe=chip,boxrule=0pt,arc=2pt,
+  left=3pt,right=3pt,top=1pt,bottom=1pt,fontupper=\footnotesize\color{accent}]{#1}}
+
+% \proyecto{título}{subtítulo}{descripción}{chips}{url}{texto enlace}
+\newcommand{\proyecto}[6]{%
+  \begin{tcolorbox}[enhanced,breakable=false,colback=white,colframe=rule,boxrule=0.6pt,arc=3pt,
+    left=8pt,right=8pt,top=6pt,bottom=6pt,borderline west={2.5pt}{0pt}{accent}]
+  {\bfseries\large #1}\hfill{\small\link{#5}{#6}}\\[1pt]
+  {\small\color{muted}#2}\par\vspace{4pt}
+  {\small #3}\par\vspace{5pt}
+  #4
+  \end{tcolorbox}\vspace{3pt}}
+
+% \entrada{título}{entidad}{fecha}{descripción}
+\newcommand{\entrada}[4]{%
+  {\bfseries #1}\hfill{\small\color{muted}#3}\\
+  {\small\color{accent}#2}\\[1pt]
+  {\small #4}\par\vspace{7pt}}
+
+% \certificado{título}{emisor · fecha}{descripción}{url o vacío}
+\newcommand{\certificado}[4]{%
+  \item {\bfseries #1} {\small\color{muted}· #2}\\
+  {\small #3\if\relax\detokenize{#4}\relax\else\ \link{#4}{Verificar}\fi}}
+
+\begin{document}
+
+% ---------- Cabecera ----------
+\begin{tcolorbox}[colback=accent,colframe=accent,arc=4pt,left=12pt,right=12pt,top=10pt,bottom=10pt,colupper=white]
+{\fontsize{24}{28}\selectfont\bfseries José Antonio Casado Molina}\\[3pt]
+{\large Desarrollador de software · Portafolio}\\[8pt]
+{\small
+Baena, Córdoba (España)\quad|\quad
+\href{mailto:jacasadomolina@gmail.com}{jacasadomolina@gmail.com}\quad|\quad
+\href{https://github.com/jcasadomolina}{github.com/jcasadomolina}\\[2pt]
+\href{https://www.linkedin.com/in/jose-antonio-casado-molina/}{linkedin.com/in/jose-antonio-casado-molina}\quad|\quad
+\href{https://jcasadomolina.github.io}{jcasadomolina.github.io}}
+\end{tcolorbox}
+
+\vspace{6pt}
+Graduado en Ingeniería del Software por la Universidad de Málaga con un perfil técnico versátil en
+desarrollo de sistemas web y móviles. Experiencia práctica en Frontend con Angular e iOS con Swift
+(UIKit y SwiftUI), complementada con base Full-Stack en Python, trabajo con metodologías ágiles (Scrum)
+y flujo GitFlow.
+
+% ---------- Experiencia ----------
+\section{Experiencia}
+\entrada{Desarrollador de Aplicaciones (Prácticas)}{ViewNext (Málaga)}{2026}
+{Implementación de más de 15 componentes escalables en Swift para la app nativa de Iberdrola,
+desarrollo frontend en Angular con pruebas unitarias (Jasmine y Karma) y colaboración en equipo
+Scrum con GitFlow.}
+
+% ---------- Proyectos ----------
+\section{Proyectos}
+
+\proyecto{AirPass}{Gestor de contraseñas compatible con KeePass · App para Windows y Android}
+{Gestor de contraseñas que usa el formato abierto KDBX~4 de KeePass. Cifrado AES-256/ChaCha20 con
+Argon2id, sincronización con fusión de cambios vía Google Drive, OneDrive, Dropbox o Nextcloud/WebDAV,
+y sincronización directa por QR en la red local con canal cifrado AES-GCM. Desbloqueo con huella en
+Android y bloqueo automático.}
+{\chip{Kotlin}\chip{Compose Multiplatform}\chip{Android}\chip{Gradle}}
+{https://github.com/jcasadomolina/AirPass}{github.com/jcasadomolina/AirPass}
+
+\proyecto{Nodex}{Notas y enlaces organizados con IA · Aplicación web full stack (PWA)}
+{Aplicación para guardar notas y enlaces que una IA agrupa y relaciona por significado, con búsqueda
+semántica (pgvector), grafo interactivo, tareas y recordatorios con notificaciones push. Incluye un modo
+demo para probarla sin registrarse, con una cuenta de ejemplo que se borra a las 24 horas.}
+{\chip{Next.js}\chip{React}\chip{TypeScript}\chip{Express}\chip{PostgreSQL}}
+{https://github.com/jcasadomolina/Nodex}{github.com/jcasadomolina/Nodex}
+
+\proyecto{PlayFerry}{Listas de Spotify a YouTube Music · Herramienta de terminal}
+{Asistente de terminal que pasa listas de reproducción de Spotify a YouTube Music. Importa la lista
+exportada, busca cada canción y decide si es la misma comparando título, artista y duración; las
+dudosas se las pregunta al usuario. Inicio de sesión con código de dispositivo de Google, sin
+contraseñas, y exportación de listas a CSV.}
+{\chip{Python}\chip{Rich}\chip{ytmusicapi}}
+{https://github.com/jcasadomolina/playferry}{github.com/jcasadomolina/playferry}
+
+\proyecto{DANApp (TFG)}{Prevención de los efectos de la DANA · Aplicación web-móvil}
+{Solución de ciclo completo enfocada en la mitigación de impactos de fenómenos meteorológicos
+extremos, integrando procesamiento de datos con Pandas y NumPy. Trabajo Fin de Grado.}
+{\chip{Python}\chip{Pandas}\chip{NumPy}}
+{https://github.com/jcasadomolina}{github.com/jcasadomolina}
+
+\proyecto{Síntesis de OCR de números en Vitis HLS}{Modelo neuronal para hardware}
+{Red neuronal convolucional (CNN) que reconoce dígitos manuscritos del 0 al 9 a partir de imágenes de
+28\,×\,28 píxeles. Escrita en C/C++, con tres variantes del mismo acelerador para estudiar distintos
+compromisos entre simplicidad, paralelismo y latencia en flujos de síntesis de alto nivel (HLS).}
+{\chip{C++}\chip{Python}\chip{Vitis HLS}}
+{https://github.com/jcasadomolina/CNN-OCR-en-C-para-MNIST}{Ver en GitHub}
+
+\proyecto{Curso de Desarrollo Web y Frameworks}{Repositorio de proyectos y retos}
+{Proyectos y retos organizados por niveles que cubren frontend, backend, APIs, persistencia,
+seguridad y aplicaciones full stack.}
+{\chip{Frontend y backend}\chip{APIs y persistencia}\chip{Seguridad y full stack}}
+{https://github.com/jcasadomolina/Curso-Programacion-Desarrollo-web-Frameworks}{Ver en GitHub}
+
+% ---------- Tecnologías ----------
+\section{Tecnologías}
+\begin{tabular}{@{}>{\raggedright}m{2.6cm}m{14cm}@{}}
+{\small\bfseries\color{muted}Móvil} & \chip{Swift}\chip{Xcode}\chip{Kotlin}\chip{Android}\chip{Jetpack Compose}\\[3pt]
+{\small\bfseries\color{muted}Web} & \chip{TypeScript}\chip{JavaScript}\chip{Angular}\chip{React}\chip{Next.js}\chip{Vue}\chip{Node.js}\chip{Express}\\[3pt]
+{\small\bfseries\color{muted}Backend} & \chip{Python}\chip{Java}\chip{Spring Boot}\chip{Hibernate}\chip{C++}\\[3pt]
+{\small\bfseries\color{muted}Bases de datos} & \chip{PostgreSQL}\chip{MySQL}\chip{SQL Server}\\[3pt]
+{\small\bfseries\color{muted}Herramientas} & \chip{Git}\chip{GitHub}\chip{Gradle}\chip{Scrum}\chip{GitFlow}\chip{Jasmine y Karma}
+\end{tabular}
+
+% ---------- Formación ----------
+\section{Formación}
+\entrada{Grado en Ingeniería del Software}{Universidad de Málaga}{2021 -- 2026}
+{Formación universitaria en ingeniería del software con enfoque en desarrollo de aplicaciones y arquitectura.}
+\entrada{Bachillerato Tecnológico}{Escuelas Profesionales Sagrada Familia (Baena)}{2019 -- 2021}
+{Base técnica preuniversitaria orientada a tecnología e ingeniería.}
+
+% ---------- Certificados ----------
+\section{Certificados}
+\begin{itemize}[leftmargin=12pt,itemsep=5pt,label={\color{accent}\textbullet}]
+\certificado{Integrated Skills in English (ISE II) · Inglés B2}{Trinity College London · 2026}
+  {Certificado oficial de nivel B2 (MCER) en las cuatro destrezas.}
+  {https://certificates.trinitycollege.com/88a45201-67df-4a00-89af-b036ed5620d2}
+\certificado{Itinerario: Desarrollo web. Frameworks}{Fundae · 2026}
+  {150 horas de desarrollo web con frameworks de frontend y backend. Diploma de aprovechamiento.}
+  {https://www.efundae.es/mod/customcert/verify_certificate.php?code=LaEjYlO67E}
+\certificado{Nivel 4: Desarrollo de Aplicaciones Móviles}{Fundae · 2026}
+  {39 horas de desarrollo de aplicaciones móviles. Diploma de aprovechamiento.}
+  {https://www.efundae.es/mod/customcert/verify_certificate.php?code=e9rv3XCPsU}
+\certificado{Nivel 3: Frameworks - Frontend}{Certificación}
+  {Certificación de nivel 3 en frameworks de frontend.}{}
+\certificado{Angular 21 - Desde cero hasta profesional}{Udemy}
+  {14,5 horas de especialización en Angular.}
+  {https://www.udemy.com/certificate/UC-b30f4b0a-7259-48e1-ba41-731c2d9b5294/}
+\certificado{Angular: Pruebas Unitarias con Jasmine y Karma}{Udemy}
+  {6,5 horas de testing frontend con Jasmine y Karma.}
+  {https://www.udemy.com/certificate/UC-7018f9f0-346e-4221-adb7-daee84503a11/}
+\certificado{Copilot: Fundamentos de IA de Microsoft}{Santander Open Academy}
+  {8 horas sobre fundamentos de IA aplicada con Copilot.}
+  {https://lms.santanderopenacademy.com/courses/340}
+\certificado{Introducción a la programación con Python}{Santander Open Academy}
+  {8 horas de introducción práctica al desarrollo con Python.}
+  {https://lms.santanderopenacademy.com/courses/508}
+\certificado{Curso TFG Informática y Telecomunicación}{Universidad de Málaga}
+  {15 horas sobre el desarrollo y la documentación del trabajo fin de grado.}
+  {https://prod-gonce-verifirma.uma.es/verifirma/code/786A-6161-6233P434E-5965}
+\end{itemize}
+
+% ---------- Otros datos ----------
+\section{Otros datos}
+\begin{itemize}[leftmargin=12pt,itemsep=2pt,label={\color{accent}\textbullet}]
+\item \textbf{Idiomas:} español nativo; inglés B2 certificado por Trinity College London (ISE II).
+\item \textbf{Metodologías:} Scrum, GitFlow y técnicas de Ciencia de Datos aplicadas a proyectos software.
+\item \textbf{Movilidad:} carné de conducir B, vehículo propio y disponibilidad para movilidad geográfica nacional.
+\end{itemize}
+
+\end{document}
